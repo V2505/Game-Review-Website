@@ -1,0 +1,183 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Strike</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@1,600&family=Playwrite+US+Modern:wght@100..400&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+    <!-- logo -->
+  <link href="{% static 'assets/img/logos/logo2.jpg' %}" rel="icon">
+
+
+  <!-- Main CSS File -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">  
+  <link href="{% static 'assets/css/games/GamePage.css' %}" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="Gp/assets/css/main.css"> -->
+
+</head>
+
+<body style="background-image: url('{% static 'assets/img/Counter_Strike/BackCS.jpeg' %}');">
+  <div class="container">
+    <section class="heading">
+      <h1>Introduction to Counter-Strike</h1>
+      <p class="text-center">Counter-Strike (CS) is a multiplayer tactical first-person shooter (FPS) that has
+        defined competitive gaming for over two decades. Originally developed as a mod for Half-Life in 1999 by Minh
+        "Gooseman" Le and Jess Cliffe, it quickly gained popularity. Valve Corporation acquired the rights and released
+        the official version in 2000.</p>
+    </section>
+     
+      <div class="col-md-12 mapa hover-3d" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-item position-relative">
+          <h2 class="cent">1. Gameplay Overview</h2>
+          <h3>1.1 Team-Based Tactical Shooter</h3>
+          <p>Counter-Strike is played between two teams:</p>
+          <ul>
+            <li><strong>Terrorists (T):</strong> Their objective is to plant a bomb (C4) or hold hostages.</li>
+            <li><strong>Counter-Terrorists (CT):</strong> Their goal is to defuse the bomb or rescue hostages.</li>
+          </ul>
+
+          <h3>1.2 Economy System</h3>
+          <p>Players earn in-game currency based on their performance, which is used to purchase weapons, armor, and
+            gear.
+          </p>
+
+          <h3>1.3 Weapons and Shooting Mechanics</h3>
+          <p>The game features a variety of weapons with unique recoil patterns, requiring precise aiming and movement
+            control.</p>
+        </div>
+      </div>
+        
+     
+      <div class="container" style="margin: 0%;padding: 0%;">
+        <div class="row gy-1">
+          <!-- <div class="col-md-12"> -->
+          <div class="col-lg-4">
+            <div  style="position: relative;">
+            <img src="{% static 'assets/img/Counter_Strike/CS2.jpeg' %}" style="width: 100%; height: auto;"  class="img-fluid rounded hover-3d"
+              alt="Counter Strike Image 1">
+              <img src="{% static 'assets/img/Counter_Strike/CS6.jpg' %} " style="width: 100%; height: auto;" class="img-fluid rounded hover-3d" alt="">
+              <div><a href="{% static 'assets/img/Counter_Strike/CS2.jpeg' %}" title="Branding 2"
+                data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                  class="bi bi-zoom-in"></i></a></div>
+            </div>
+            <i class="bi bi-zoom-in" style="color: black;width: 50px;height: auto;"></i>
+          </div>
+          <div class="col-lg-7">
+            <div style="position: relative;">
+            <img src="{% static 'assets/img/Counter_Strike/CS1.png' %}" style="width: 100%; height: auto;" class="img-fluid rounded hover-3d glightbox preview-link"
+              alt="Counter Strike Image 2">
+            </div>
+          </div>
+          <!-- </div> -->
+        </div>
+
+        <div class="row gy-1">
+          <!-- <div class="col-md-12"> -->
+          <div class="col-lg-6">
+            <div style="position: relative;">
+            <img src="{% static 'assets/img/Counter_Strike/CS3.jpg' %}" style="width: 100%; height: auto;" class="img-fluid rounded hover-3d"
+              alt="Counter Strike Image 1">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div style="position: relative;">
+            <img src="{% static 'assets/img/Counter_Strike/CS5.jpg' %}" style="width: 100%; height: auto;" class="img-fluid rounded hover-3d glightbox preview-link"
+              alt="Counter Strike Image 2"><i
+              class="bi bi-zoom-in"></i>
+            </div>
+          </div>
+          <div class="col-lg-12">
+            <div style="position: relative;">
+            <img src="{% static 'assets/img/Counter_Strike/CS4.jpg' %}" style="width: 100%; height: auto;" class="img-fluid rounded hover-3d glightbox preview-link"
+              alt="Counter Strike Image 2"><i
+              class="bi bi-zoom-in"></i>
+            </div>
+          </div>
+          <!-- </div> -->
+        </div>
+      </div>
+        
+         
+    <div class="col-md-12 mapa hover-3d">
+      <div class="service-item position-relative">
+        <h2 class="cent">2. Evolution of Counter-Strike</h2>
+        <h3>2.1 Counter-Strike 1.6 (2003)</h3>
+        <p>The most iconic version, featuring refined hitboxes, improved netcode, and balanced weapons.</p>
+
+        <h3>2.2 Counter-Strike: Condition Zero (2004)</h3>
+        <p>Introduced single-player missions but was less successful than 1.6.</p>
+
+        <h3>2.3 Counter-Strike: Source (2004)</h3>
+        <p>Featured improved graphics but had different movement mechanics that some players disliked.</p>
+
+        <h3>2.4 Counter-Strike: Global Offensive (CS:GO) (2012)</h3>
+        <p>Introduced matchmaking, skins, and became a major esports title.</p>
+
+        <h3>2.5 Counter-Strike 2 (CS2) (2023)</h3>
+        <p>A complete overhaul using the Source 2 engine with better graphics and mechanics.</p>
+      </div>
+    </div>
+
+    <div class="col-md-12 mapa hover-3d">
+      <div class="service-item position-relative">
+        <h2 class="cent">3. Impact on Gaming and Esports</h2>
+        <h3>3.1 Competitive Gaming and Esports</h3>
+        <p>CS has been a cornerstone of esports with major tournaments like ESL, PGL, and BLAST Premier.</p>
+
+        <h3>3.2 Influence on the FPS Genre</h3>
+        <p>Inspired games like Valorant and Rainbow Six Siege with its tactical gameplay and economy-based system.</p>
+
+        <h3>3.3 Skin Market and Virtual Economy</h3>
+        <p>CS:GO introduced weapon skins, leading to a massive virtual economy.</p>
+      </div>
+    </div>
+
+    <div class="col-md-12 mapa hover-3d">
+      <div class="service-item position-relative">
+        <h2 class="cent">4. Conclusion</h2>
+        <p>Counter-Strike remains one of the greatest multiplayer shooters, with CS2 ensuring its legacy continues for
+          years.</p>
+      </div>
+    </div>
+    <div class="container2 hover-3d">
+    <div class="row">
+      <h2>Reviews</h2>
+      <div class="col  review hover-3d "><header>review</header><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam magni officiis in, assumenda possimus nesciunt quia accusamus? Sunt esse aspernatur ratione similique, eveniet consequatur earum, adipisci officiis libero voluptatem porro laudantium eum.</p><footer>-Venom32</footer></div>
+      <div class="col  review hover-3d "><header>review</header><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam magni officiis in, assumenda possimus nesciunt quia accusamus? Sunt esse aspernatur ratione similique, eveniet consequatur earum, adipisci officiis libero voluptatem porro laudantium eum.</p><footer>-Venom32</footer></div>
+
+    </div>
+
+    <div class="row">
+      <div class="col review hover-3d "><header>review</header><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam magni officiis in, assumenda possimus nesciunt quia accusamus? Sunt esse aspernatur ratione similique, eveniet consequatur earum, adipisci officiis libero voluptatem porro laudantium eum.</p><footer>-Venom32</footer></div>
+      <div class="col review hover-3d "><header>review</header><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam magni officiis in, assumenda possimus nesciunt quia accusamus? Sunt esse aspernatur ratione similique, eveniet consequatur earum, adipisci officiis libero voluptatem porro laudantium eum.</p><footer>-Venom32</footer></div>
+
+  </div>
+
+</div>
+      
+  </div>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  <script>$(".images img").click(function(){
+    $("#full-image").attr("src", $(this).attr("src"));
+    $('#image-viewer').show();
+  });
+  
+  $("#image-viewer .close").click(function(){
+    $('#image-viewer').hide();
+  });</script>
+</body>
+
+</html>

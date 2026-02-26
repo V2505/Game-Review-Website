@@ -1,0 +1,126 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game News</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=DM+Sans:wght@100..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'assets/css/news/news_style.css' %}" rel="stylesheet">
+
+    <style>
+        /* Styling for zoom effect */
+        .zoom-container {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .zoom-container img {
+            width: 100%;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .zoom-container:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Fullscreen image modal */
+        .fullscreen-img {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .fullscreen-img img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container mt-4">
+        <section>
+            <h1><b>Final Fantasy Commander Cards Are Coming To Magic: The Gathering Arena</b></h1>
+            <h4>Cloud, Terra, and other Final Fantasy heroes are coming to Magic: The Gathering Arena.</h4>
+        </section>
+        <br>
+        <div class="row" style="text-align: left;">
+            <div class="col-md-8">
+                <p>This summer, characters from Square Enix's Final Fantasy video games are being reimagined through
+                    Magic: The Gathering trading cards. The Final Fantasy Commander cards are also coming to the Magic:
+                    The Gathering Arena video game.</p>
+                <p>During a livestream, it was announced that the four face commanders and the four backup commanders
+                    from the Final Fantasy decks will be in Arena. Currently revealed commanders include Cloud from
+                    Final Fantasy VII, Tidus from Final Fantasy X, Y'shtola from Final Fantasy XIV, and Terra from Final
+                    Fantasy VI.</p>
+            </div>
+            <div class="col-md-4 zoom-container" onclick="showFullscreenImage(this)">
+                <img src="{% static 'assets/img/news/Fantasy_Com/N1.jpg' %}" class="img-fluid" alt="Image 1">
+            </div>
+        </div>
+
+        <div class="row" style="text-align: left;">
+            <div class="col-md-4 zoom-container" onclick="showFullscreenImage(this)">
+                <img src="{% static 'assets/img/news/Fantasy_Com/N2.jpg' %}" class="img-fluid" alt="Image 1">
+            </div>
+            <div class="col-md-8">
+                <p>While only four Final Fantasy titles are represented in the current batch of commanders, Wizards of
+                    the Coast’s official site notes that every mainline Final Fantasy game will be depicted through the
+                    lens of Magic: The Gathering.</p>
+                <p>The upcoming Commander decks will retell the stories of Final Fantasy VI, VII, X, and XIV. Wizards of
+                    the Coast has also teased two new game mechanics that will be introduced through this crossover,
+                    with details coming in May.</p>
+            </div>
+        </div>
+
+        <p>Magic: The Gathering's Final Fantasy card decks will hit stores on June 13, with preorders now live.
+            However, there's no word on when the Final Fantasy Commander cards will debut in Arena.</p>
+
+        <div class="col zoom-container" onclick="showFullscreenImage(this)">
+            <img src="{% static 'assets/img/news/Fantasy_Com/N3.jpg' %}"
+                class="img-fluid" alt="News Image">
+        </div>
+    </div>
+
+    <!-- Fullscreen Image Modal -->
+    <div class="fullscreen-img" id="fullscreenImg" onclick="closeFullscreenImage()">
+        <img id="fullscreenImage">
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function showFullscreenImage(imgElement) {
+            document.getElementById('fullscreenImage').src = imgElement.querySelector('img').src;
+            document.getElementById('fullscreenImg').style.display = 'flex';
+        }
+
+        function closeFullscreenImage() {
+            document.getElementById('fullscreenImg').style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>

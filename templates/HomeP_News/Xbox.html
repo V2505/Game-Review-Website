@@ -1,0 +1,128 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game News</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=DM+Sans:wght@100..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    {% comment %} <link href="{% static 'assets/css/news/news_style.css' %}" rel="stylesheet"> {% endcomment %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Styling for zoom effect */
+        .zoom-container {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .zoom-container img {
+            width: 100%;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .zoom-container:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Fullscreen image modal */
+        .fullscreen-img {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .fullscreen-img img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container mt-4">
+        <section>
+            <h1><b>Xbox Showcases Will Now Have PlayStation And
+                    Nintendo Logos</b></h1>
+            <h4>Microsoft's multiplatform initiative takes another step.</h4>
+        </section>
+
+        <div class="row" style="text-align: left;">
+            <div class="col-md-8">
+                <p>Going forward, Microsoft will be showing PlayStation and Nintendo logos along with the Xbox logo
+                    during its future gaming showcases.</p>
+                <p>"But I just want to be transparent with people, for shipping on Nintendo Switch, we’re gonna put that
+                    [logo]. For shipping on PlayStation, on Steam," Xbox boss Phil Spencer said in an interview with
+                    Xbox Era. "People should know the storefronts where they can get our games, but I want people to be
+                    able to experience our Xbox community in our games and everything we have to offer, on every screen
+                    we can."</p>
+            </div>
+            <div class="col-md-4 zoom-container" onclick="showFullscreenImage(this)">
+                <img src="{% static 'assets/img/news/Xbox/N1.jpg' %}" class="img-fluid" alt="Image 1">
+            </div>
+        </div>
+
+        <div class="row" style="text-align: left;">
+            <div class="col-md-4 zoom-container" onclick="showFullscreenImage(this)">
+                <img src="{% static 'assets/img/news/Xbox/N2.jpg' %}" class="img-fluid" alt="Image 1">
+            </div>
+            <div class="col-md-8">
+                <p>He explained that discussions to add these logos took place in June, but by the time Microsoft made
+                    its decision, the assets weren't ready. He also reiterated Xbox's multiplatform strategy, as it
+                    allows Microsoft to create bigger games while also supporting its own hardware and platform
+                    services.</p>
+                <p>Gaming showcases from platform holders like PlayStation, Nintendo, and Xbox typically only show their
+                    own logos along with the trailers they're presenting, even if the games are multiplatform. For
+                    example, PlayStation's latest State of Play presentation only showed PS4 and PS5 logos at the end of
+                    trailers, while Nintendo Directs only show the Switch logo.</p>
+            </div>
+        </div>
+        <div style="text-align: left;">
+            <p>During Xbox's most recent showcase, the January 2025 Developer Direct, Microsoft mentioned other
+                platforms that the games it presented were going to, including PS5 and PC. These include Ninja Gaiden 4,
+                Clair Obscur: Expedition 33, and Doom: The Dark Ages.</p>
+            <p>Spencer also recently said that he's no longer trying to move PS5 players over to Xbox anymore, and is
+                instead meeting them there.</p>
+        </div>
+    </div>
+
+    <!-- Fullscreen Image Modal -->
+    <div class="fullscreen-img" id="fullscreenImg" onclick="closeFullscreenImage()">
+        <img id="fullscreenImage">
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function showFullscreenImage(imgElement) {
+            document.getElementById('fullscreenImage').src = imgElement.querySelector('img').src;
+            document.getElementById('fullscreenImg').style.display = 'flex';
+        }
+
+        function closeFullscreenImage() {
+            document.getElementById('fullscreenImg').style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>

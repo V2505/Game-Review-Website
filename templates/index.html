@@ -1,0 +1,537 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>GameHub</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="{% static 'assets/img/logos/logo1.png' %}" rel="icon">
+  <link href="{% static 'assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css" rel="stylesheet' %}">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'assets/css/main_css/main.css' %}" rel="stylesheet">
+  <style>
+    #news_list {
+      transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+
+    }
+
+    #news_list:hover {
+      box-shadow: 0 5px 15px rgba(245, 242, 242, 0.943);
+      transform: rotateX(1deg) rotateY(1deg) scale(1.02);
+
+
+
+    }
+  </style>
+  <!-- =======================================================
+  * Template Name: Gp
+  * Template URL: https://bootstrapmade.com/gp-free-multipurpose-html-bootstrap-template/
+  * Updated: Aug 15 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="{% url 'home' %}%" class="logo d-flex align-items-center me-auto me-lg-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename  playwrite-us-modern "
+          style="color:rgb(225, 222, 38); background: linear-gradient(45deg, red, blue); border-radius: 10px; border: 2px solid whitesmoke;">
+          GameHub</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero"><i class="bi bi-house-door-fill" style="padding: 5px; font-size:30px"></i> Home<br></a>
+          </li>
+          <li><a href="#services"><i class="bi bi-newspaper" style="padding: 5px; font-size:30px"></i>News</a></li>
+          <li><a href="#portfolio"><i class="bi bi-joystick" style="padding: 5px; font-size:30px"></i>Featured Games</a>
+          </li>
+          <li><a href="#contact"><i class="bi bi-person-rolodex" style="padding: 5px; font-size: 30px;"></i>Contact</a>
+          </li>
+          <li><a href="{% url 'login' %}"><i class="bi bi-person-rolodex"
+                style="padding: 5px; font-size: 30px;"></i>Login</a>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="slider-container"></div>
+    </section><!-- /Hero Section -->
+
+
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="playwrite-us-modern">News</h2>
+        <p>Check News</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" style="justify-content: center;text-align: center;">
+
+        <a href="{% url 'Fantasy_news' %}">
+          <div class="row" id="news_list" style="margin: 10px;padding: 2px ;">
+            <div class="col-md-9" style="color: rgb(255, 254, 254); text-align: left;">
+              <h4 style="color: #f1ad25;">Final Fantasy Commander Cards Are Coming To Magic: The
+                Gathering Arena</h4> Cloud, Terra, and other Final Fantasy heroes are coming to Magic: The Gathering
+              Arena.
+            </div>
+            <div class="col-md-3"> <img src="{% static 'assets/img/News_images/fantasy_commander.jpg' %}"
+                style="height: 120px;width: 170px;box-shadow: 0 5px 15px  rgb(255, 255, 255);" alt=""></div>
+
+          </div>
+        </a>
+
+        <a href="{% url 'Legacy_news' %}">
+          <div class="row " id="news_list" style="margin: 10px;padding: 2px ;">
+            <div class="col-md-9" style="color: rgb(255, 255, 255); text-align: left;">
+              <h4 style="color: #f1ad25;">Legacy Of Kain: Soul Reaver 1&2 Remastered Deluxe Physical
+                Edition Looks Awesome</h4>Legacy of Kain's $50 Deluxe Edition comes with a cool steelbook case, art
+              book, and soundtrack.
+              Preorders are live now at Amazon.
+            </div>
+            <div class="col-md-3"> <img src="{% static 'assets/img/News_images/legacy_of_kane.jpg' %}"
+                style="height: 120px;width: 170px;box-shadow: 0 5px 15px  rgb(255, 255, 255);" alt="">
+            </div>
+          </div>
+        </a>
+
+        <a href="{% url 'MarvelR_news' %}">
+          <div class="row " id="news_list" style="margin: 10px;padding: 2px ;">
+            <div class="col-md-9" style="color: rgb(255, 255, 255); text-align: left;">
+              <h4 style="color: #f1ad25;">Marvel Rivals The Thing Gameplay Reveal Shows Off The
+                Clobbering Vanguard</h4>The Thin arrives alon side Human Torch in Marvel Rivals as art of the mid-season
+              u date.
+            </div>
+            <div class="col-md-3"> <img src="{% static 'assets/img/News_images/Vanguard.jpeg' %}"
+                style="height: 120px;width: 170px;box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);" alt=""></div>
+          </div>
+        </a>
+
+        <a href="{% url 'Gta6_news' %}">
+          <div class="row " id="news_list" style="margin: 10px;padding: 2px ;">
+            <div class="col-md-9" style="color: rgb(255, 252, 252); text-align: left;">
+              <h4 style="color: #f1ad25;">GTA 6 Release Date Might Be Comin Into Focus</h4>Borderlands 4 getting a
+              release date might offer some clues as to when GTA 6 is releasing.
+            </div>
+            <div class="col-md-3"> <img src="{% static 'assets/img/News_images/GTA6_release.png' %}"
+                style="height: 120px;width: 170px;box-shadow: 0 5px 15px rgb(255, 255, 255);" alt=""></div>
+          </div>
+        </a>
+
+        <a href="{% url 'Xbox_news' %}">
+          <div class="row " id="news_list" style="margin: 10px;padding: 2px ;">
+            <div class="col-md-9" style="color: rgb(255, 255, 255);text-align: left;">
+              <h4 style="color: #f1ad25;">Xbox Showcases Will Now Have PlayStation And Nintendo Logos</h4>Microsoft's
+              multiplatform initiative takes another step.
+            </div>
+            <div class="col-md-3"> <img src="{% static 'assets/img/News_images/Xbox_Nintendo.jpg' %}"
+                style="height: 120px;width: 170px;box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);" alt=""></div>
+          </div>
+
+      </div>
+      </a>
+
+    </section><!-- /Services Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Games</h2>
+        <p> Games</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-action">Action</li>
+            <li data-filter=".filter-adventure">Adventure</li>
+            <li data-filter=".filter-horror">Horror</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row isotope-container  " data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-action game-hover">
+              <img src="{% static 'assets/img/Featured_Games/Counter_Strike_Cover.jpg' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover ">
+                <h4>Action</h4>
+                <p>Game : <strong>Counter-Strike 2</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Counter_Strike_Cover.jpg' %}" title="App 1"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_1' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-horror game-hover">
+              <img src="{% static 'assets/img/Featured_Games/Amenti_Cover.jpg' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Horror</h4>
+                <p>Game : <strong>Amenti</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Amenti_Cover.jpg' %}" title="Product 1"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_2' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-adventure game-hover">
+              <img src="{% static 'assets/img/Featured_Games/RDR2_Cover.jpg' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Adventure</h4>
+                <p>Game : <strong>Red Dead Redemption 2</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/RDR2_Cover.jpg' %}" title="Branding 1"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_3' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-adventure game-hover">
+              <img src="{% static 'assets/img/Featured_Games/Assassin_Creed_Cover.jpg' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Adventure</h4>
+                <p>Game : <strong>Assassin Creed Odyssey</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Assassin_Creed_Cover.jpg' %}" title="App 2"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_4' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-horror game-hover">
+              <img src="{% static 'assets/img/Featured_Games/Kamla_Cover.png' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Horror</h4>
+                <p>Game : <strong>Kamla</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Kamla_Cover.png' %}" title="Product 2"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_9' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-action game-hover">
+              <img src="{% static 'assets/img/Featured_Games/COD_MW_Cover.jpg' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Action</h4>
+                <p>Game : <strong>Call of Duty Modern Warfare</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/COD_MW_Cover.jpg' %}" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_5' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-action game-hover">
+              <img src="{% static 'assets/img/Featured_Games/NFS_Payback_Cover.png' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Action</h4>
+                <p>Game : <strong>Need For Speed Payback</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/NFS_Payback_Cover.png' %}" title="App 3"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_6' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-adventure game-hover">
+              <img src="{% static 'assets/img/Featured_Games/BM_Wukong_Cover.png' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Adventure</h4>
+                <p>Game : <strong>Black Myth Wukong</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Counter_Strike_Cover.jpg' %}" title="Product 3"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_7' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-adventure game-hover">
+              <img src="{% static 'assets/img/Featured_Games/Uncharted_4_Cover.png' %}" class="img-fluid" alt="">
+              <div class="portfolio-info game-hover">
+                <h4>Adventure</h4>
+                <p>Game : <strong>Uncharted 4 : A Thief End</strong></p>
+                <a href="{% static 'assets/img/Featured_Games/Uncharted_4_Cover.png' %}" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="{% url 'Game_8' %}" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!--Community Section-->
+  
+
+    <!--/Community Section-->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Contact Us</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="mb-4" data-aos="fade-up" data-aos-delay="200" >
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d863.8541577999838!2d73.94325502946566!3d18.487105430429413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2e9fa2247f23f%3A0x78bdefb8be72aee7!2sKalepadal%2C%20Shiv%20Nagar%2C%20Hadapsar%2C%20Pune%2C%20Autadwadi%20Handewadi%2C%20Maharashtra%20411028!5e0!3m2!1sen!2sin!4v1740727619867!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>Kalepadal,Hadapsar,Pune</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>9182736455</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>gamereview@gmail.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <center>
+              {% for x in messages %}
+
+              <h5>
+
+                <div id="myAlert" class="alert alert-warning alert-dismissible fade show" role="alert">
+                  <strong style="color:green;">{{x}}</strong>
+                  <button type="button" class="close" data-bs-dismiss="alert" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+                </div>
+
+                <script>
+                  // Function to dismiss the alert after a specified duration
+                  function dismissAlert() {
+                    var alertDiv = document.getElementById('myAlert');
+                    if (alertDiv) {
+                      alertDiv.classList.add('fade');
+                      setTimeout(function () {
+                        alertDiv.style.display = 'none';
+                      }, 1000); // Change 1000 to the desired duration in milliseconds (e.g., 3000 for 3 seconds)
+                    }
+                  }
+
+                  // Automatically dismiss the alert after 3 seconds (adjust the time as needed)
+                  setTimeout(dismissAlert, 3000); // 3000 milliseconds = 3 seconds
+                </script>
+
+
+              </h5>
+
+              {% endfor %}
+
+            </center>
+            <form method="POST" name="contactus_form">
+              <!-- In front of action="this name should be technical name of function using contact.html page is showing on the browser which we write in urls.py file as views.reg" -->
+
+              {% csrf_token %}
+              <!-- Cross-Site Request Forgery (CSRF) is an attack that forces authenticated users to submit a request to a Web application against which they are currently authenticated.
+      CSRF Token used to prevent unathorized person could not submit form from your website-->
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Your Name" name="name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" class="form-control" placeholder="Your Email" name="email" required>
+              </div>
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Contact No." name="phone" required>
+              </div>
+              <div class="form-group">
+                <textarea name="message" id="" cols="30" rows="7" class="form-control" placeholder="Message"
+                  required></textarea>
+              </div>
+              <div class="form-group">
+                <input type="submit" value="Submit" class="btn btn-primary py-3 px-5" name="submit">
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+
+    <div class="copyright">
+      <div class="container text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">GameReview</strong> <span>All Rights Reserved</span>
+        </p>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="https://bootstrapmade.com/"><strong>Vinay</strong></a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const images = [
+        "{% static 'assets/img/Home_Page/Back1.jpg' %}",
+        "{% static 'assets/img/Home_Page/Back2.jpg' %}",
+        "{% static 'assets/img/Home_Page/Back3.jpg' %}",
+        "{% static 'assets/img/Home_Page/Back4.jpg' %}",
+        "{% static 'assets/img/Home_Page/Back5.jpg' %}"
+      ];
+
+      let index = 0;
+      const heroSection = document.getElementById("hero");
+
+      function changeBackground() {
+        heroSection.style.backgroundImage = `url(${images[index]})`;
+        index = (index + 1) % images.length;
+      }
+
+      changeBackground(); // Set initial background
+      setInterval(changeBackground, 3000); // Change every 3 seconds
+    });
+    /**
+   * Initiate glightbox
+   */
+    const glightbox = GLightbox({
+      selector: '.glightbox'
+    });
+
+    /**
+     * Init isotope layout and filters
+     */
+    document.querySelectorAll('.isotope-layout').forEach(function (isotopeItem) {
+      let layout = isotopeItem.getAttribute('data-layout') ?? 'masonry';
+      let filter = isotopeItem.getAttribute('data-default-filter') ?? '*';
+      let sort = isotopeItem.getAttribute('data-sort') ?? 'original-order';
+
+      let initIsotope;
+      imagesLoaded(isotopeItem.querySelector('.isotope-container'), function () {
+        initIsotope = new Isotope(isotopeItem.querySelector('.isotope-container'), {
+          itemSelector: '.isotope-item',
+          layoutMode: layout,
+          filter: filter,
+          sortBy: sort
+        });
+      });
+
+      isotopeItem.querySelectorAll('.isotope-filters li').forEach(function (filters) {
+        filters.addEventListener('click', function () {
+          isotopeItem.querySelector('.isotope-filters .filter-active').classList.remove('filter-active');
+          this.classList.add('filter-active');
+          initIsotope.arrange({
+            filter: this.getAttribute('data-filter')
+          });
+          if (typeof aosInit === 'function') {
+            aosInit();
+          }
+        }, false);
+      });
+
+    });
+  </script>
+
+  <!-- Online user script -->
+  
+
+
+</body>
+
+</html>
